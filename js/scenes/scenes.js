@@ -29,6 +29,8 @@ export default () => {
             { name: "Experiement", path: "./Experiement.js", public: true },
             { name: "DnD", path: "./DnD/game.js", public: true },
             { name: "minime"     , path: "./minime.js"     , public: true },
+            { name: "kbdEvents"  , path: "./kbdEvents.js"  , public: true },
+            { name: "kbdEvents2" , path: "./kbdEvents2.js" , public: true },
       ]
    };
 }
